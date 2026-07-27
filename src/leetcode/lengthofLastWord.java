@@ -17,7 +17,7 @@ public class lengthofLastWord {
     }
 
     public static void main (String[]args){
-        String s = "   fly me   to   the moon  ";
+        String s = "fly me   to   the moonnnnn";
         lengthofLastWord ld = new lengthofLastWord();
         System.out.println(ld.lengthOfLastWord(s));
     }
